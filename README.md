@@ -10,7 +10,7 @@ The SDK is on [Maven Central](https://central.sonatype.com/artifact/com.appelium
 implementation("com.appelium:feedback:<feedback-version>")
 ```
 
-If your app uses OkHttp, also add `com.appelium:okhttp-v4`, which captures its requests for the [network logs](https://developer.appelium.com/documentation/feedback/android/network-logs/). The [integration guide](https://developer.appelium.com/documentation/feedback/android/integration/) also covers the requirements, the permissions and apps that use Firebase.
+If your app uses OkHttp, also add `com.appelium:okhttp-v4`, which captures its requests for the [network logs](https://developer.appelium.com/documentation/feedback/network-logs/). The [integration guide](https://developer.appelium.com/documentation/feedback/android/integration/) also covers the requirements, the permissions and apps that use Firebase.
 
 ## Start the SDK
 
@@ -44,6 +44,6 @@ You find the API key in the settings of your application in the [Dashboard](http
 
 ## Documentation
 
-The [developer portal](https://developer.appelium.com/documentation/) describes every feature and its options, from [bug reports](https://developer.appelium.com/documentation/feedback/android/bug-reports/) and [crash reports](https://developer.appelium.com/documentation/feedback/android/crash-reports/), with the [upload of R8 mapping files](https://developer.appelium.com/documentation/feedback/android/mapping-upload/), to [error reports](https://developer.appelium.com/documentation/feedback/android/error-reports/) and [performance traces](https://developer.appelium.com/documentation/feedback/android/performance-traces/). The [release notes](https://developer.appelium.com/release-notes/) list what each version adds.
+The [developer portal](https://developer.appelium.com/documentation/) describes every feature and its options, from [bug reports](https://developer.appelium.com/documentation/feedback/bug-reports/) and [crash reports](https://developer.appelium.com/documentation/feedback/crash-reports/), with the [upload of R8 mapping files](https://developer.appelium.com/documentation/feedback/symbol-upload/), to [error reports](https://developer.appelium.com/documentation/feedback/error-reports/) and [performance traces](https://developer.appelium.com/documentation/feedback/performance-traces/). The [release notes](https://developer.appelium.com/release-notes/) list what each version adds.
 
 To [record your UI tests](https://www.appelium.com/ui-tests-recording) with the logs of your app, add [AppeliumTests for Android](https://github.com/Appelium/AppeliumTests-Android) to your instrumented tests. For iOS apps, see [AppeliumFeedback for iOS](https://github.com/Appelium/AppeliumFeedback) and its [integration guide](https://developer.appelium.com/documentation/feedback/ios/integration/).
